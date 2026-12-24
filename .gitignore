@@ -1,0 +1,5 @@
+.env
+.claude/State/
+.claude/settings.local.json
+.DS_Store
+CLAUDE.local.md
